@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yellowbrick": {
+      "type": "http",
+      "url": "https://www.joinyellowbrick.com/api/mcp"
+    }
+  }
+}

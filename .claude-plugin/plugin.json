@@ -1,0 +1,39 @@
+{
+  "name": "yellowbrick",
+  "displayName": "Yellowbrick",
+  "version": "0.1.13",
+  "description": "Discover stock pitches and investment research from analysts, investors and institutions. Find opportunities that match your criteria.",
+  "author": {
+    "name": "Yellowbrick Investing Inc.",
+    "email": "feedback@joinyellowbrick.com",
+    "url": "https://www.joinyellowbrick.com"
+  },
+  "homepage": "https://www.joinyellowbrick.com",
+  "repository": "https://github.com/Yellowbrick-Investing/yellowbrick-plugin",
+  "license": "MIT",
+  "keywords": [
+    "stocks",
+    "investing",
+    "trading",
+    "equities",
+    "stock research",
+    "stock analysis",
+    "stock ideas",
+    "stock pitches",
+    "trade ideas",
+    "investment ideas",
+    "investment opportunities",
+    "investment research",
+    "equity research",
+    "company research",
+    "company analysis",
+    "analyst research",
+    "investment thesis",
+    "investment strategy",
+    "research reports",
+    "portfolio ideas"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://www.joinyellowbrick.com/privacy",
+  "termsOfServiceUrl": "https://www.joinyellowbrick.com/terms-of-service"
+}

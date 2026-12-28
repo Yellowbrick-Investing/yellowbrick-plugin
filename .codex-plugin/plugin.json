@@ -1,0 +1,36 @@
+{
+  "name": "yellowbrick",
+  "version": "0.1.13",
+  "description": "Discover stock pitches and investment research from analysts, investors and institutions. Find opportunities that match your criteria.",
+  "author": {
+    "name": "Yellowbrick Investing Inc.",
+    "email": "feedback@joinyellowbrick.com",
+    "url": "https://www.joinyellowbrick.com"
+  },
+  "homepage": "https://www.joinyellowbrick.com",
+  "repository": "https://github.com/Yellowbrick-Investing/yellowbrick-plugin",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Yellowbrick",
+    "shortDescription": "Read top stock pitches",
+    "longDescription": "Find stock ideas and research companies directly in ChatGPT, using pitches from over 4,000 analysts, investors and institutions across blogs, newsletters, Substack, Twitter, fund letters and more. New pitches added daily.\n\n- **Find opportunities:** Get ranked stock ideas, top-performing pitches and trending companies. Search in plain language by sector, strategy, market cap, country or author.\n- **Research companies:** Create reports with bull and bear cases, financials, valuations and charts, available as downloadable PDFs.\n- **Compare authors:** Review returns, excess returns and win rates by sector, company size, strategy and bullish or bearish calls.\n- **Analyze pitches:** Track how an author's thesis on a company evolves, see which conditions they recommend monitoring and use Codex to automate checks and alerts.",
+    "developerName": "Yellowbrick Investing Inc.",
+    "category": "Finance",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://www.joinyellowbrick.com",
+    "supportURL": "https://www.joinyellowbrick.com/support",
+    "privacyPolicyURL": "https://www.joinyellowbrick.com/privacy",
+    "termsOfServiceURL": "https://www.joinyellowbrick.com/terms-of-service",
+    "defaultPrompt": [
+      "Help me find interesting companies that have been pitched recently.",
+      "Create a research report for a company I'm interested in."
+    ],
+    "brandColor": "#350009",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

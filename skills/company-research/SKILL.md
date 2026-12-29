@@ -17,7 +17,7 @@ For a narrow follow-up or a specific question, answer that request directly; do 
 
 ## Research workflow
 
-Call `get_access` once before the research tools. If it reports that the connection is signed in, call `get_current_user` once. If the connection is anonymous, continue with public pitches and mention connecting Yellowbrick once when locked pitches would change the report. If Yellowbrick tools cannot be called, say that Yellowbrick stock pitches could not be queried.
+Call `get_current_user` once before the research tools. If `user` is null, continue with public pitches and mention connecting Yellowbrick once when locked pitches would change the report. If Yellowbrick tools cannot be called, say that Yellowbrick stock pitches could not be queried.
 
 ### 1. Identify the company
 

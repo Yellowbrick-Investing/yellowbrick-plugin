@@ -29,7 +29,7 @@ Use that preference for every search below. Carry forward a preference the user 
 
 When the user states no preference, do not ask them to pick one. Look for new pitches from top authors and say that this is the assumption.
 
-Call `get_access` once. If it reports that the connection is signed in, call `get_current_user` once. Author subscriptions are a taste signal for ranking. They are the search universe only when the user asks for authors they follow. If the connection is anonymous, continue with public pitches. Mention connecting Yellowbrick once when locked pitches, followed authors, saved filters, or watchlists would change the result.
+Call `get_current_user` once. Author subscriptions are a taste signal for ranking. They are the search universe only when the user asks for authors they follow. Saved filter names are available searches, not a default universe. If `user` is null, continue with public pitches. Mention connecting Yellowbrick once when locked pitches, followed authors, saved filters, or watchlists would change the result.
 
 ### 2. Plan the search
 

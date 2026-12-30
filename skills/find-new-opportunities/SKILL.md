@@ -84,7 +84,7 @@ Drop a name when the pitch, the company, or the author record is too incomplete 
 
 ### Chart each opportunity
 
-Follow the visualize skill, including its chart reference, and draw one inline interactive chart for each company. Place it with that opportunity. When the chart renderer can load a font file, use Geist Sans from the plugin `assets/fonts/` (`../../assets/fonts/` from this skill).
+Follow the visualize skill, including its chart reference, and draw one inline interactive chart for each company. Place it with that opportunity. Use a clean, readable, professional sans-serif font unless the user specifies another font.
 
 The chart is a fundamental series from `get_company_financials`, not the stock price. A price target, a multiple, or a move since the pitch is a reason to name the operating measure that would have to change. It is not a reason to plot `closes`.
 

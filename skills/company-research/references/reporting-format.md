@@ -153,7 +153,7 @@ Aim for a finished institutional investment report: bold hierarchy, black text, 
 
 | Element                     | Default                                                   |
 | --------------------------- | --------------------------------------------------------- |
-| Main font                   | Geist Sans / Geist, embedded in the PDF and chart exports |
+| Main font                   | Clean, readable, professional sans-serif                  |
 | Body                        | Regular, about 9.8-10.5 pt, 14-15 pt leading              |
 | Company title               | Bold, about 30-32 pt                                      |
 | Main section heading        | Bold, about 18-20 pt                                      |
@@ -168,7 +168,7 @@ Aim for a finished institutional investment report: bold hierarchy, black text, 
 | Positive / negative returns | Green `#147D3F` / red `#BA2525`                           |
 | Links                       | Restrained blue `#155CA2`                                 |
 
-Use the Geist Sans files bundled with this plugin in `assets/fonts/`: `Geist-Regular.ttf`, `Geist-Medium.ttf`, `Geist-SemiBold.ttf`, `Geist-Bold.ttf` and `Geist-Italic.ttf`. From this skill those files are at `../../assets/fonts/`. Embed those files in the PDF and chart exports. Keep `assets/fonts/OFL.txt` with the font files. Verify that chart rendering also uses Geist rather than silently falling back to another font.
+Use a clean, readable, professional sans-serif font by default for the report and its charts. A font specified by the user takes precedence. Embed the chosen font in the PDF and chart exports when the renderer supports it. Verify that chart rendering uses the same family rather than silently falling back to another font.
 
 Use regular, medium, semibold and bold weights consistently. Reserve italics for occasional titles or quotation emphasis. Keep punctuation, decimal precision, date formats and capitalization consistent. Align numerical columns; use tabular numerals where supported. Never use dark blue as the main body color.
 
@@ -193,7 +193,7 @@ Each exhibit should contain:
 - Selective endpoint labels, a few useful headline figures and an annotation explaining the material inflection. Every highlight must be supported by the data.
 - A compact source/method note identifying Yellowbrick, the period basis and any calculation. State when quarter labels are LTM period ends.
 
-Use black for the primary series, gray for context and orange for the focal series or period. Maintain the report's Geist typography and white background. Prefer direct labels; use simple legends only where needed. Use light gridlines, deliberate tick spacing and generous margins. Start bars at zero. Avoid 3D effects, gradients, excessive markers, crowded value labels, arbitrary dual axes and unexplained color changes.
+Use black for the primary series, gray for context and orange for the focal series or period. Maintain the report's sans-serif typography and white background. Prefer direct labels; use simple legends only where needed. Use light gridlines, deliberate tick spacing and generous margins. Start bars at zero. Avoid 3D effects, gradients, excessive markers, crowded value labels, arbitrary dual axes and unexplained color changes.
 
 Chart only returned series or transparent calculations from them. Do not smooth missing observations, invent intermediate values or chart an author's forecast as an actual. Label any forecast/scenario distinctly and cite its pitch. Keep current valuation assumptions separate from historical financial evidence.
 

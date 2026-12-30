@@ -2,13 +2,14 @@
   "name": "yellowbrick",
   "displayName": "Yellowbrick",
   "version": "0.1.14",
-  "description": "Discover stock pitches and investment research from analysts, investors and institutions. Find opportunities that match your criteria.",
+  "description": "Find stock ideas and research companies directly in Claude, using pitches from over 4,000 analysts, investors and institutions across blogs, newsletters, Substack, Twitter, fund letters and more. New pitches added daily.\n\n• Find opportunities: Get ranked stock ideas, top-performing pitches and trending companies. Search in plain language by sector, strategy, market cap, country or author.\n\n• Research companies: Create reports with bull and bear cases, financials, valuations and charts, available as downloadable PDFs.\n\n• Compare authors: Review returns, excess returns and win rates by sector, company size, strategy and bullish or bearish calls.\n\n• Analyze pitches: Track how an author's thesis on a company evolves, see which conditions they recommend monitoring and use Claude to automate checks and alerts.",
   "author": {
     "name": "Yellowbrick Investing Inc.",
     "email": "feedback@joinyellowbrick.com",
     "url": "https://www.joinyellowbrick.com"
   },
   "homepage": "https://www.joinyellowbrick.com",
+  "documentationUrl": "https://docs.joinyellowbrick.com",
   "repository": "https://github.com/Yellowbrick-Investing/yellowbrick-plugin",
   "license": "MIT",
   "keywords": [

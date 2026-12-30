@@ -52,9 +52,7 @@
           "Help me find interesting companies that have been pitched recently.",
           "Create a research report for a company I'm interested in."
         ],
-        "brandColor": "#350009",
-        "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "brandColor": "#350009"
       },
       "review": {
         "test_cases": {

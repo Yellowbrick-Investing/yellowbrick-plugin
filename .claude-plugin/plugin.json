@@ -1,7 +1,7 @@
 {
   "name": "yellowbrick",
   "displayName": "Yellowbrick",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "description": "Discover stock pitches and investment research from analysts, investors and institutions. Find opportunities that match your criteria.",
   "author": {
     "name": "Yellowbrick Investing Inc.",
@@ -33,7 +33,7 @@
     "research reports",
     "portfolio ideas"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.joinyellowbrick.com/privacy",
   "termsOfServiceUrl": "https://www.joinyellowbrick.com/terms-of-service"
 }

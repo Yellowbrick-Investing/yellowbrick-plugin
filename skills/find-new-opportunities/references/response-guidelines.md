@@ -27,7 +27,7 @@ After the last opportunity, close with: "Let me know if you'd like to research a
 
 ## Chart
 
-Each opportunity has one inline interactive chart, produced by following the visualize skill and its chart reference. [example-response.md](example-response.md) leaves these charts out. Put the chart after the financials table and before `#### What has to happen`.
+Each opportunity has one inline interactive chart, produced by following the visualize skill and its chart reference. [example-response.md](example-response.md) leaves these charts out. Put the chart after the financials table and before `#### What has to happen`. When the chart renderer can load a font file, use Geist Sans from the plugin `assets/fonts/`.
 
 Chart one fundamental series from `get_company_financials` across the LTM periods: the revenue, margin, cash-flow, leverage, return, or valuation-multiple measure the pitch depends on. Pick that measure per company. A price target or a stock move belongs in the prose. Do not plot `closes`, `last_price`, market cap, or the 52-week range. Use only returned points. Leave the chart out when no fundamental series came back. Do not say that it was left out or that a period was missing.
 

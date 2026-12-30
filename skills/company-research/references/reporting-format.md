@@ -168,7 +168,7 @@ Aim for a finished institutional investment report: bold hierarchy, black text, 
 | Positive / negative returns | Green `#147D3F` / red `#BA2525`                           |
 | Links                       | Restrained blue `#155CA2`                                 |
 
-Obtain the official Vercel Geist distribution, retaining its license where bundled. Embed the font. Verify that chart rendering also uses Geist rather than silently falling back to another font. If it cannot be obtained, use a standard sans serif font.
+Use the Geist Sans files bundled with this plugin in `assets/fonts/`: `Geist-Regular.ttf`, `Geist-Medium.ttf`, `Geist-SemiBold.ttf`, `Geist-Bold.ttf` and `Geist-Italic.ttf`. From this skill those files are at `../../assets/fonts/`. Embed those files in the PDF and chart exports. Keep `assets/fonts/OFL.txt` with the font files. Verify that chart rendering also uses Geist rather than silently falling back to another font.
 
 Use regular, medium, semibold and bold weights consistently. Reserve italics for occasional titles or quotation emphasis. Keep punctuation, decimal precision, date formats and capitalization consistent. Align numerical columns; use tabular numerals where supported. Never use dark blue as the main body color.
 

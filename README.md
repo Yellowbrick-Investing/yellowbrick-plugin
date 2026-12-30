@@ -1,6 +1,6 @@
 # Yellowbrick
 
-Yellowbrick is an agent plugin for stock research. It connects ChatGPT, Codex, Claude, and Grok to Yellowbrick pitches from analysts, investors, and institutions.
+Yellowbrick is a plugin for stock research. It connects Claude to Yellowbrick pitches from analysts, investors, and institutions.
 
 Use it to find recent stock ideas, research a named public company, compare author track records, and read the bull and bear cases behind a pitch. The plugin talks to the Yellowbrick MCP server and includes skills for company research and opportunity search.
 

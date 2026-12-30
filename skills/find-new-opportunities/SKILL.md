@@ -68,7 +68,7 @@ Aim for 15 to 20 companies. One pitch per company: the most recent substantive t
 
 ### 5. Research each shortlisted company
 
-Batch `get_pitch` for every selected `pitch_id`. After those pitches are read, call `get_authors` once with every username and the focuses those pitches support. Call `get_company_financials` and `get_company_pricing` per company. Do not call `get_pitch_download_url`.
+Batch `get_pitch` for every selected `pitch_id`. After those pitches are read, call `get_authors` once with every username and the focuses those pitches support. Call `get_company_financials` and `get_company_pricing` per company. Do not request a stored copy of a pitch.
 
 For each company:
 
